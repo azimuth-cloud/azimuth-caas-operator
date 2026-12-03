@@ -18,8 +18,9 @@ jobs:
 
   publish_charts:
     permissions:
-      contents: write
+      contents: read
       pull-requests: write
+      id-token: write
     needs: [publish_images]
     uses: ./.github/workflows/publish-charts.yaml
     with:

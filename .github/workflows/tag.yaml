@@ -2,7 +2,6 @@ name: on tag
 
 on:
   push:
-    branches: ['**']
     tags: ['**']
 
 jobs:
@@ -22,6 +21,7 @@ jobs:
       pull-requests: write
       id-token: write
     needs: [publish_images]
+    secrets: inherit
     uses: ./.github/workflows/publish-charts.yaml
     with:
       ref: ${{ github.ref }}

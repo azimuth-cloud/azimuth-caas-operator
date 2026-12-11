@@ -42,3 +42,8 @@ updates:
       - dependency-name: "bcrypt"
         versions:
         - ">4.3.0"
+      # >=4.15.0 currently unsupported by Slurm appliance
+      - dependency-name: "openstacksdk"
+        versions:
+        - ">=4.15.0"
+

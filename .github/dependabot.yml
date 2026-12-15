@@ -9,6 +9,7 @@ updates:
     schedule:
       # Check for new versions weekly
       interval: weekly
+      day: wednesday
     # Update all actions in a single PR
     groups:
       github-actions:
@@ -28,6 +29,7 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+      day: wednesday
     groups:
       pip-updates:
         patterns: ["*"]
@@ -46,4 +48,3 @@ updates:
       - dependency-name: "openstacksdk"
         versions:
         - ">=4.15.0"
-

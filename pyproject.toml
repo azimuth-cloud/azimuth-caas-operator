@@ -41,6 +41,9 @@ dev = [
 
 [tool.uv]
 exclude-newer = "7 days"
+[tool.uv.exclude-newer-package]
+easykube = false
+kube-custom-resource = false
 
 [build-system]
 requires = ["hatchling", "hatch-vcs"]
